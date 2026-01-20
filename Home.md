@@ -4,7 +4,6 @@
 
 ## Pages
 - Project Overview
-- Local Development
 - Architecture
 - API Conventions
 - Deployment & Operations

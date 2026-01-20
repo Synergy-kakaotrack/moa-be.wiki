@@ -4,6 +4,7 @@
 
 ## Pages
 - Project Overview
+- Core Feature Flow
 - Architecture
 - API Conventions
 - Deployment & Operations

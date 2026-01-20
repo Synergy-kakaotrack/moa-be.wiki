@@ -1,6 +1,4 @@
-# MOA Backend Wiki
-
-이 위키는 MOA 백엔드 레포의 개발/운영 문서를 정리합니다.
+> 이 위키는 MOA 백엔드 레포의 개발/운영 문서를 정리합니다.
 
 ## Pages
 - Project Overview

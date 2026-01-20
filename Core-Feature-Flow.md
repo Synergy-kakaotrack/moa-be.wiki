@@ -1,5 +1,3 @@
-# Core Feature Flow
-
 ## 구성 요소
 - Browser Extension: 드래그/스크랩 → Draft 생성 요청
 - Backend API: 추천/저장/조회/요약 제공

@@ -1,4 +1,4 @@
-# 주요 기능 흐름(Core Feature Flow / System Flow)
+# Core Feature Flow
 
 ## 구성 요소
 - Browser Extension: 드래그/스크랩 → Draft 생성 요청
